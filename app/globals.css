@@ -13,4 +13,6 @@ body {
   background-color: var(--color-white);
   color: var(--color-black);
   font-family: var(--font-a);
+  box-sizing: border-box;
+  font-size: 1rem;
 }
