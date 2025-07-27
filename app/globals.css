@@ -7,7 +7,7 @@
   --font-a: var(--font-atkinson);
   --color-white: #fff;
   --color-black: #000;
-  --color-main: #fe850d
+  --color-main: #fe850d;
 }
 body {
   background-color: var(--color-white);

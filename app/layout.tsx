@@ -24,7 +24,7 @@ export default function RootLayout({
       <head>
         
       </head>
-      <body className={`${atkinson.className}`}>
+      <body className={`${atkinson.className} ${atkinson.variable}`}>
         {children}
       </body>
     </html>
