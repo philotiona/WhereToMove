@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Atkinson_Hyperlegible } from "next/font/google";
 import "./globals.css";
+import Header from "@/components/parts/Header/Header";
 
 const atkinson = Atkinson_Hyperlegible({
   subsets: ["latin"],
@@ -24,8 +25,10 @@ export default function RootLayout({
       <head>
         
       </head>
-      <body className={`${atkinson.className}`}>
+      <body className={`${atkinson.className} ${atkinson.variable}`}>
+        <Header/>
         {children}
+
       </body>
     </html>
   );
