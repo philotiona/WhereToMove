@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 
 export default function Header(): ReactNode { 
     return(
-        <header className={`z-10 fixed p-4 w-full h-auto bg-transparent flex flex-row justify-between items-center `}>
+        <header className={`z-10 fixed p-4 w-full h-auto bg-white flex flex-row justify-between items-center `}>
             <div className= {`font-bold flex justify-start items-center text-2xl w-1/3`}>
                 WT<span className={`font-bold text-[var(--color-main)]`}>Move</span>
             </div>
