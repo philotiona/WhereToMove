@@ -12,8 +12,8 @@ export default function Hero():ReactNode {
                         <p>So, what what is the best country in the world?</p>
                         <p>Not that obvious, but there is always an answer. Based on pure statistical data, not opinions</p>
                     </div>
-                    <div className="font-bold italic w-1/2 h-full text-8xl font-stretch-50% flex flex-col justify-center items-center bg-black text-white">
-                        WTM<br /><span className="text-4xl non-italic font-bold">index</span>
+                    <div className="w-1/2 h-1/2 text-6xl flex flex-col justify-center items-center border border-t-0 border-b-0 border-[var(--color-main)] backdrop-blur-xs">
+                        <span className="text-[var(--color-main)] font-[var(--font-atkinson-mono)]">Where To Move</span><span className="text-4xl non-italic font-bold">index</span>
                     </div>
                 </div>
         </section>

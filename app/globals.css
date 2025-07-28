@@ -5,6 +5,7 @@
 
 :root{
   --font-a: var(--font-atkinson);
+  --font-am: var(--font-atkinson-mono);
   --color-white: #fff;
   --color-black: #000;
   --color-main: #fe850d;
