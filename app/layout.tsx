@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Atkinson_Hyperlegible } from "next/font/google";
+import { Atkinson_Hyperlegible, Atkinson_Hyperlegible_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/parts/Header/Header";
 
@@ -9,6 +9,13 @@ const atkinson = Atkinson_Hyperlegible({
   weight: ["400", '700'],
   variable: "--font-atkinson"
 })
+const atkinson_mono = Atkinson_Hyperlegible_Mono({
+  subsets:["latin"],
+  display: "swap",
+  weight: ["400","700"],
+  variable: "--font-atkinson-mono"
+})
+
 
 export const metadata: Metadata = {
   title: "WTM: Best countries for immigration",
@@ -25,7 +32,7 @@ export default function RootLayout({
       <head>
         
       </head>
-      <body className={`${atkinson.className} ${atkinson.variable}`}>
+      <body className={`${atkinson.className} ${atkinson.variable} ${atkinson_mono.variable}`}>
         <Header/>
         {children}
 
