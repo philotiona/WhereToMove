@@ -35,7 +35,7 @@ export default function RootLayout({
       <body className={`${atkinson.className} ${atkinson.variable} ${atkinson_mono.variable}`}>
         <Header/>
         {children}
-
+        
       </body>
     </html>
   );
